@@ -1,0 +1,22 @@
+{
+  "customerID": "LOW-RISK-003",
+  "gender": "Female",
+  "seniorCitizen": 0,
+  "partner": "Yes",
+  "dependents": "Yes",
+  "tenure": 60,
+  "phoneService": "Yes",
+  "multipleLines": "Yes",
+  "internetService": "Fiber optic",
+  "onlineSecurity": "Yes",
+  "onlineBackup": "Yes",
+  "deviceProtection": "Yes",
+  "techSupport": "Yes",
+  "streamingTV": "Yes",
+  "streamingMovies": "Yes",
+  "contract": "Two year",
+  "paperlessBilling": "No",
+  "paymentMethod": "Credit card (automatic)",
+  "monthlyCharges": 115.50,
+  "totalCharges": 6930.0
+}

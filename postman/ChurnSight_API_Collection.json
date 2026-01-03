@@ -1,0 +1,88 @@
+{
+    "info": {
+        "name": "ChurnSight API - Hackathon Tests",
+        "description": "Colección de pruebas para el API de predicción de churn",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "1. Status - Verificar API",
+            "request": {
+                "method": "GET",
+                "url": "http://localhost:8080/api/v1/status"
+            }
+        },
+        {
+            "name": "2. Predicción - Cliente ALTO RIESGO",
+            "request": {
+                "method": "POST",
+                "url": "http://localhost:8080/api/v1/predict",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"customerID\": \"TEST-001\",\n    \"gender\": \"Male\",\n    \"seniorCitizen\": 1,\n    \"partner\": \"No\",\n    \"dependents\": \"No\",\n    \"tenure\": 2,\n    \"phoneService\": \"Yes\",\n    \"multipleLines\": \"No\",\n    \"internetService\": \"Fiber optic\",\n    \"onlineSecurity\": \"No\",\n    \"onlineBackup\": \"No\",\n    \"deviceProtection\": \"No\",\n    \"techSupport\": \"No\",\n    \"streamingTV\": \"No\",\n    \"streamingMovies\": \"No\",\n    \"contract\": \"Month-to-month\",\n    \"paperlessBilling\": \"Yes\",\n    \"paymentMethod\": \"Electronic check\",\n    \"monthlyCharges\": 85.50,\n    \"totalCharges\": 171.00\n}"
+                }
+            }
+        },
+        {
+            "name": "3. Predicción - Cliente BAJO RIESGO",
+            "request": {
+                "method": "POST",
+                "url": "http://localhost:8080/api/v1/predict",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"customerID\": \"TEST-002\",\n    \"gender\": \"Female\",\n    \"seniorCitizen\": 0,\n    \"partner\": \"Yes\",\n    \"dependents\": \"Yes\",\n    \"tenure\": 48,\n    \"phoneService\": \"Yes\",\n    \"multipleLines\": \"Yes\",\n    \"internetService\": \"DSL\",\n    \"onlineSecurity\": \"Yes\",\n    \"onlineBackup\": \"Yes\",\n    \"deviceProtection\": \"Yes\",\n    \"techSupport\": \"Yes\",\n    \"streamingTV\": \"Yes\",\n    \"streamingMovies\": \"Yes\",\n    \"contract\": \"Two year\",\n    \"paperlessBilling\": \"No\",\n    \"paymentMethod\": \"Credit card (automatic)\",\n    \"monthlyCharges\": 95.00,\n    \"totalCharges\": 4560.00\n}"
+                }
+            }
+        },
+        {
+            "name": "4. Predicción - Cliente MEDIO RIESGO",
+            "request": {
+                "method": "POST",
+                "url": "http://localhost:8080/api/v1/predict",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"customerID\": \"TEST-003\",\n    \"gender\": \"Male\",\n    \"seniorCitizen\": 0,\n    \"partner\": \"No\",\n    \"dependents\": \"No\",\n    \"tenure\": 12,\n    \"phoneService\": \"Yes\",\n    \"multipleLines\": \"No\",\n    \"internetService\": \"DSL\",\n    \"onlineSecurity\": \"No\",\n    \"onlineBackup\": \"Yes\",\n    \"deviceProtection\": \"No\",\n    \"techSupport\": \"No\",\n    \"streamingTV\": \"Yes\",\n    \"streamingMovies\": \"No\",\n    \"contract\": \"One year\",\n    \"paperlessBilling\": \"Yes\",\n    \"paymentMethod\": \"Bank transfer (automatic)\",\n    \"monthlyCharges\": 65.00,\n    \"totalCharges\": 780.00\n}"
+                }
+            }
+        },
+        {
+            "name": "5. Obtener Todos los Clientes",
+            "request": {
+                "method": "GET",
+                "url": "http://localhost:8080/api/v1/customers"
+            }
+        },
+        {
+            "name": "6. Dashboard de Métricas",
+            "request": {
+                "method": "GET",
+                "url": "http://localhost:8080/api/v1/predict/dashboard"
+            }
+        },
+        {
+            "name": "7. Clientes Priorizados por Riesgo",
+            "request": {
+                "method": "GET",
+                "url": "http://localhost:8080/api/v1/predict/prioritized"
+            }
+        }
+    ]
+}

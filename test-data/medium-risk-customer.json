@@ -1,0 +1,22 @@
+{
+  "customerID": "MED-RISK-002",
+  "gender": "Male",
+  "seniorCitizen": 0,
+  "partner": "Yes",
+  "dependents": "No",
+  "tenure": 24,
+  "phoneService": "Yes",
+  "multipleLines": "Yes",
+  "internetService": "DSL",
+  "onlineSecurity": "Yes",
+  "onlineBackup": "No",
+  "deviceProtection": "Yes",
+  "techSupport": "No",
+  "streamingTV": "No",
+  "streamingMovies": "No",
+  "contract": "One year",
+  "paperlessBilling": "Yes",
+  "paymentMethod": "Bank transfer (automatic)",
+  "monthlyCharges": 65.20,
+  "totalCharges": 1564.80
+}
